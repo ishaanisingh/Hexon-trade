@@ -2,10 +2,10 @@ import React from 'react';
 
 function Main(params) {
     return( 
-        <div className='container'>
-            <div className='row'>
-                <img src='media/home.Hero.png' alt='Main Image' />
-                <h1>
+        <div className='container p-5 mb-5'>
+            <div className='row text-center'>
+                <img src='media/home.Hero.png' alt='Main Image' className='mb-5'/>
+                <h1 className='mt-5'>
                 Invest in everything
                 </h1>
                 <p>
