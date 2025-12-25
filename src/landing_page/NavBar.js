@@ -9,7 +9,7 @@ function Navbar() {
       <div class="container p-2">
         <a class="navbar-brand" href="#">
           <img
-            src="media/logo.svg"
+            src="media/logo.png"
             style={{ width: "25%" }}
             alt="Logo"
           />
